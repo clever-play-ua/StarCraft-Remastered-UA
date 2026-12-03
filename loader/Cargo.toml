@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["scr_loader", "scr_loader_dll"]
+
+[profile.release]
+debug = 1
